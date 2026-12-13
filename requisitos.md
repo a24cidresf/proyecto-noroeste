@@ -58,16 +58,3 @@
 1. **Estado real y compatibilidad del servidor actual (5 años de antigüedad) y del NAS de 4 TB:** ¿Qué características/estado tienen ambos equipos, cuál es su capacidad útil real disponible y si resulta viable reutilizarlos o conviene destinar parte del presupuesto a reforzar o sustituir alguno?
 2. **Distribución exacta y volumen de los ~2 TB actuales y ritmo de crecimiento:** ¿Cómo se reparten hoy esos ~2 TB entre planos/diseños pesados, documentación general y archivos de facturación/nóminas, y qué crecimiento anual de datos se estima?
 3. **Condiciones de red y teletrabajo (IP pública/CGNAT, ancho de banda de subida y necesidades de los 6 puestos remotos):** ¿La fibra de 600 Mbps dispone de IP pública (estática o dinámica) y qué velocidad de subida tiene, qué tipos/tamaños de archivos abren en remoto los 6 trabajadores simultáneos y si se aceptan cortes puntuales en algún tramo horario concreto (por ejemplo, a primera o última hora)?
-```[cite: 1, 2, 3, 4, 5, 6, 7]
-
-### Pasos rápidos para subirlo a tu repositorio
-1. Abre tu carpeta local de `proyecto-noroeste` y guarda el contenido anterior en `requisitos.md` (sin modificar `README.md`)[cite: 1, 3].
-2. Ejecuta en terminal:
-   ```bash
-   git status
-   git add requisitos.md
-   git commit -m "Añadir catálogo de requisitos de Noroeste Diseño S.L."
-   git push
-   ```[cite: 3]
-
-¿Quieres que revisemos o ajustemos algún matiz de `README.md` o algún requisito concreto antes de hacer el *commit*?
